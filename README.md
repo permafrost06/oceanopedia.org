@@ -2,6 +2,18 @@
 
 Static Astro replacement for oceanopedia.org, built with TypeScript, Tailwind CSS, and pnpm.
 
+## Screenshots
+
+Captured from [oceanopedia.org](https://oceanopedia.org/).
+
+### Homepage
+
+![Oceanopedia homepage with ocean video background, navigation, and latest articles](docs/screenshots/homepage.png)
+
+### Featured articles
+
+![Oceanopedia article cards for interviews and tutorials](docs/screenshots/articles.png)
+
 ## Commands
 
 ```sh
